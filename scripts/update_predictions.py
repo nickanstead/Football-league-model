@@ -72,7 +72,7 @@ def start_year(season):
 
 def load_seasons(repo_dir):
     by_season = defaultdict(list)
-    csv_path = os.path.join(repo_dir, "EnglandLeagueResults.csv")
+    csv_path = os.path.join(repo_dir, "League_Results.csv")
     with open(csv_path, newline='', encoding='utf-8', errors='replace') as f:
         reader = csv.DictReader(f)
         for r in reader:
